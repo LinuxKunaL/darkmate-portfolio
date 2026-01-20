@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+* {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+@theme {
+
+  --color-success-500: #10b981;
+  --color-warning-500: #fbbf24;
+  --color-error-500: #ef4444;
+  --color-info-500: #3b82f6;
+
+  --color-white: #fff;
+  --color-black: #000;
+
+  --color-neutral-950: #050505;
+  --color-neutral-900: #0a0a0b;
+  --color-neutral-850: #0f0f10;
+  --color-neutral-800: #121212;
+  --color-neutral-750: #141415;
+  --color-neutral-700: #19191a;
+  --color-neutral-650: #202021;
+  --color-neutral-600: #28282a;
+  --color-neutral-550: #2d2d2f;
+  --color-neutral-500: #373739;
+  --color-neutral-450: #3e3e41;
+  --color-neutral-400: #666666;
+  --color-neutral-350: #757575;
+  --color-neutral-300: #999999;
+  --color-neutral-200: #cccccc;
+  --color-neutral-150: #d9d9d9;
+  --color-neutral-100: #e6e6e6;
+  --color-neutral-50: #f2f2f2;
+  --color-neutral-25: #fcfcfc;
+}
+
+.container {
+  width: 100%;
+  @media (width >= 40rem /* 640px */) {
+    max-width: 40rem /* 640px */;
+  }
+  @media (width >= 48rem /* 768px */) {
+    max-width: 48rem /* 768px */;
+  }
+  @media (width >= 64rem /* 1024px */) {
+    max-width: 64rem /* 1024px */;
+  }
+  @media (width >= 80rem /* 1280px */) {
+    max-width: 80rem /* 1280px */;
+  }
+  @media (width >= 96rem /* 1536px */) {
+    max-width: 86rem /* 1536px */;
+  }
+}
