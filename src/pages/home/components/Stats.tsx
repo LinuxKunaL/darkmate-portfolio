@@ -1,5 +1,5 @@
 import LogoLoop from "@components/motion/LogoLoop";
-
+import CountUp from "@components/motion/CountUp";
 import projectName1 from "@assets/images/projectNames/project-name-1.svg";
 import projectName2 from "@assets/images/projectNames/project-name-2.svg";
 import projectName3 from "@assets/images/projectNames/project-name-3.svg";
@@ -60,19 +60,40 @@ function Stats() {
       <div className="border-t border-b border-dashed border-neutral-700 p-5 flex gap-10 justify-around flex-row">
         <div className="text-center flex flex-col gap-4">
           <span className="text-3xl text-neutral-50 font-semibold">
-            {statsData.clients}+
+            <CountUp
+              from={25}
+              to={Number(statsData.clients)}
+              separator=","
+              direction="up"
+              duration={1}
+              className="count-up-text"
+            />+
           </span>
           <p className="text-neutral-300 text-sm">Happy Clients</p>
         </div>
         <div className="text-center flex flex-col gap-4">
           <span className="text-3xl text-neutral-50 font-semibold">
-            {statsData.experience}+
+            <CountUp
+              from={9}
+              to={Number(statsData.experience)}
+              separator=","
+              direction="up"
+              duration={1}
+              className="count-up-text"
+            />Y+
           </span>
           <p className="text-neutral-300 text-sm">Years of Experience</p>
         </div>
         <div className="text-center flex flex-col gap-4">
           <span className="text-3xl text-neutral-50 font-semibold">
-            {statsData.completedTasks}+
+            <CountUp
+              from={37}
+              to={Number(statsData.completedTasks)}
+              separator=","
+              direction="up"
+              duration={1}
+              className="count-up-text"
+            />+
           </span>
           <p className="text-neutral-300 text-sm">Completed Tasks</p>
         </div>

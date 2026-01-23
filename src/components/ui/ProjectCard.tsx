@@ -10,10 +10,10 @@ type Props = {
 function ProjectCard({ title, image, link, description, tags }: Props) {
   return (
     <div className="p-2 lg:pr-4 flex flex-col lg:flex-row gap-2 sm:gap-5 bg-neutral-900 rounded-xl border border-neutral-700">
-      <div className="rounded-xl flex overflow-hidden lg:w-120 object-cover">
-        <img className="object-cover" src={image} alt={title} />
+      <div className="rounded-xl flex overflow-hidden flex-1 object-cover">
+        <img className="h-full object-cover" src={image} alt={title} />
       </div>
-      <div className="text-white p-3 lg:py-3 gap-4 flex flex-col">
+      <div className="text-white p-3 lg:py-3 gap-4 flex flex-col flex-1">
         <div className="flex flex-row justify-between items-center">
           <h2 className="text-2xl font-bold">{title}</h2>
           <Button icon="link" url={link}>
@@ -25,9 +25,7 @@ function ProjectCard({ title, image, link, description, tags }: Props) {
           <li className="xs:list-disc list-none">{tags[1]}</li>
           <li className="xs:list-disc list-none">{tags[2]}</li>
         </div>
-        <p className="text-neutral-300 font-medium xs:text-base text-sm ">
-          {description}
-        </p>
+        <p className="text-neutral-300 font-medium xs:text-base text-sm ">{description}</p>
       </div>
     </div>
   );

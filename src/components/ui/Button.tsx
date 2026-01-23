@@ -7,6 +7,7 @@ type Props = {
   children?: React.ReactNode | string;
   isDecryptedText?: boolean;
   className?: string;
+  decryptedTextSpeed?: number;
   isActive?: boolean;
   onClick?: () => void;
   iconPlace?: "after" | "before";
@@ -19,6 +20,7 @@ export default function Button({
   url,
   isActive = false,
   isDecryptedText = false,
+  decryptedTextSpeed = 70,
   iconPlace = "before",
   onClick,
 }: Props) {
@@ -42,7 +44,7 @@ export default function Button({
     >
       {iconPlace == "before" && <Icon icon={`mdi:${icon}`} fontSize={25} />}
       {isDecryptedText ? (
-        <DecryptedText text={children as string} speed={70} />
+        <DecryptedText text={children as string} speed={decryptedTextSpeed} />
       ) : (
         children
       )}

@@ -1,7 +1,50 @@
 [
   {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Unofficial_JavaScript_logo_2.svg",
     "title": "JavaScript",
-    "link": "",
+    "link": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
     "description": "Productivity Tool"
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Android_robot_head.svg",
+    "title": "React Native",
+    "link": "https://reactnative.dev/",
+    "description": "Android Development"
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Typescript_logo_2020.svg",
+    "title": "TypeScript",
+    "link": "https://www.typescriptlang.org/",
+    "description": "Productivity Tool"
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg",
+    "title": "React js",
+    "link": "https://react.dev/",
+    "description": "Productivity Tool"
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg",
+    "title": "Tailwind Css",
+    "link": "https://tailwindcss.com/",
+    "description": "Design Utility"
+  },
+  {
+    "image": "https://framerusercontent.com/images/k6ozZn41i4zl1BEwCZJ4sG8tojQ.svg?width=100&height=100",
+    "title": "Node js",
+    "link": "https://nodejs.org/",
+    "description": "Productivity Tool"
+  },
+  {
+    "image": "https://framerusercontent.com/images/I2PUyIGzUM4vFU54hvfvfXgwT4.svg?width=100&height=100",
+    "title": "MongoDB",
+    "link": "https://www.mongodb.com/",
+    "description": "Database Tool"
+  },
+  {
+    "image": "https://framerusercontent.com/images/rGPVOLUTwQBWqC8st0HpEYbtclM.svg?width=100&height=100",
+    "title": "Solidity",
+    "link": "https://docs.soliditylang.org/",
+    "description": "Blockchain Tool"
   }
 ]

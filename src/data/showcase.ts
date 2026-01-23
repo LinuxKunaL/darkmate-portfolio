@@ -5,24 +5,25 @@ import finteen from "@assets/images/projects/finteen.webp";
 import gigalate from "@assets/images/projects/gigalate.webp";
 import gigasync from "@assets/images/projects/gigasync.webp";
 import gigatrade from "@assets/images/projects/gigatrade.webp";
+
 import type { TProject } from "types/showcase";
 
 const androidProjects: TProject[] = [
   {
     title: "GigaBot",
     image: gigabot,
-    link: "s",
+    link: "https://github.com/LinuxKunaL/GigaCortex-ai-chat-app",
     description:
-      "Empowering fitness enthusiasts with an immersive online experience.",
-    tags: ["MERN Stack", "Tailwind Css", "Soket.io"],
+      "AI app with real-time chat, authentication, credits, and multiple model integrations.",
+    tags: ["React Native", "Ollama", "Soket.io"],
   },
   {
     title: "GigaVenue",
     image: gigavenue,
-    link: "s",
+    link: "https://github.com/LinuxKunaL",
     description:
-      "Empowering fitness enthusiasts with an immersive online experience.",
-    tags: ["MERN Stack", "Tailwind Css", "Soket.io"],
+      "React Native wedding venue booking app featuring a full management dashboard.",
+    tags: ["MERN Stack", "Tailwind Css", "Dashboard"],
   },
 ];
 
@@ -30,18 +31,18 @@ const web3Projects: TProject[] = [
   {
     title: "Gigalate",
     image: gigalate,
-    link: "s",
+    link: "https://github.com/LinuxKunaL/gigalate-crypto-wallet",
     description:
-      "Empowering fitness enthusiasts with an immersive online experience.",
-    tags: ["MERN Stack", "Tailwind Css", "Soket.io"],
+      "Browser crypto wallet smooth DeFi usage, built with React, web3, ethers.",
+    tags: ["React js", "web3.js", "ethers.js"],
   },
   {
     title: "GigaTrade",
     image: gigatrade,
-    link: "s",
+    link: "https://github.com/LinuxKunaL/gigatrade-NFTs-Marketplace",
     description:
-      "Empowering fitness enthusiasts with an immersive online experience.",
-    tags: ["MERN Stack", "Tailwind Css", "Soket.io"],
+      "GigaTrade enables users to buy, sell, and trade NFTs on blockchain.",
+    tags: ["MERN Stack", "Solidity", "Web3"],
   },
 ];
 
@@ -49,18 +50,18 @@ const webProjects: TProject[] = [
   {
     title: "FinTeen",
     image: finteen,
-    link: "s",
+    link: "https://www.fin-teen.com",
     description:
-      "Empowering fitness enthusiasts with an immersive online experience.",
-    tags: ["MERN Stack", "Tailwind Css", "Soket.io"],
+      "Empowering enthusiasts with an immersive online LMS for schools.",
+    tags: ["MERN Stack", "Tailwind Css", "LMS"],
   },
   {
     title: "GigaSync",
     image: gigasync,
-    link: "s",
+    link: "https://github.com/LinuxKunaL/gigasync-messaging-app",
     description:
-      "Empowering fitness enthusiasts with an immersive online experience.",
-    tags: ["MERN Stack", "Tailwind Css", "Soket.io"],
+      "WhatsApp-inspired messaging app featuring calls, video calling, authentication, and Google login.",
+    tags: ["MERN Stack", "WebRTC", "Soket.io"],
   },
   ...web3Projects,
 ];

@@ -2,6 +2,7 @@ import Lottie from "lottie-react";
 import Button from "@components/ui/Button";
 import handWave from "@assets/lottie/handWave.json";
 import PixelTransitionImage from "@components/motion/PixelTransition";
+import SplitTest from "@components/motion/SplitTest";
 
 import profileData from "@data/profile";
 
@@ -25,13 +26,22 @@ function Profile() {
               />
               Hello I Am
             </span>
-            <h2 className="text-white text-3xl font-bold">
-              {profileData.name}
-            </h2>
+            <SplitTest
+              text={profileData.name}
+              className="text-white text-3xl font-bold"
+              delay={50}
+              duration={1.25}
+              ease="power3.out"
+              splitType="chars"
+              from={{ opacity: 0, y: 40 }}
+              to={{ opacity: 1, y: 0 }}
+              threshold={0.1}
+              textAlign="center"
+            />
           </div>
         </div>
 
-        <div className="flex flex-col space-y-5">
+        <div className="flex flex-col">
           <div className="space-y-2 md:block hidden">
             <span className="text-neutral-300 text-xl font-semibold flex flex-row gap-1 ">
               <Lottie
@@ -42,16 +52,25 @@ function Profile() {
               />
               Hello I Am
             </span>
-            <h2 className="text-white text-3xl font-bold">
-              {profileData.name}
-            </h2>
+            <SplitTest
+              text={profileData.name}
+              className="text-white text-3xl font-bold"
+              delay={50}
+              duration={1.25}
+              ease="power3.out"
+              splitType="chars"
+              from={{ opacity: 0, y: 40 }}
+              to={{ opacity: 1, y: 0 }}
+              threshold={0.1}
+              textAlign="center"
+            />
           </div>
           <p className="text-neutral-300 md:text-lg font-medium max-w-md">
             {profileData.description}
           </p>
           <div
             aria-label="social links"
-            className="flex flex-col sm:flex-row gap-3 sm:gap-6"
+            className="flex flex-col sm:flex-row gap-3 sm:gap-6 mt-4"
           >
             <Button
               icon="github"
