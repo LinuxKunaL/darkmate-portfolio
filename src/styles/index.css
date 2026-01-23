@@ -5,6 +5,7 @@
 }
 
 @theme {
+  --breakpoint-xs: 430px;
 
   --color-success-500: #10b981;
   --color-warning-500: #fbbf24;

@@ -1,16 +1,16 @@
 import Button from "@components/ui/Button";
 import ProjectCard from "@components/ui/ProjectCard";
 import { Icon } from "@iconify/react";
-import { homePageProject } from "@data/showcase";
+import { homePageProjects } from "@data/showcase";
 
 const Showcase = () => {
   return (
     <div aria-label="showcase" className="flex flex-col mt-14 gap-2">
       <div aria-label="head" className="gap-2 flex flex-col">
-        <h2 className="text-neutral-25 text-2xl font-bold flex flex-row gap-2 items-center">
+        <h2 className="text-neutral-25 text-xl sm:text-2xl font-bold flex flex-row gap-2 items-center">
           <Icon icon="octicon:rocket-24" /> Creative Design Showcase
         </h2>
-        <p className="text-neutral-300 text-lg">
+        <p className="text-neutral-300 sm:text-lg">
           Explore a collection of my most innovative and visually stunning
           design works.
         </p>
@@ -19,7 +19,7 @@ const Showcase = () => {
         aria-label="project-list"
         className="border-t flex border-neutral-700 border-dashed mt-6 gap-5 flex-col pt-7"
       >
-        {homePageProject.map((project) => (
+        {homePageProjects.map((project) => (
           <ProjectCard {...project} />
         ))}
         <Button

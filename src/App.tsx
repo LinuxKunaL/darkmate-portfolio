@@ -3,6 +3,8 @@ import { Route } from "react-router-dom";
 import { BrowserRouter } from "react-router-dom";
 
 import Home from "@pages/home";
+import Services from "@pages/services";
+
 import Navbar from "@components/layout/Navbar";
 import Footer from "@components/layout/Footer";
 
@@ -13,7 +15,7 @@ function App() {
         <Navbar />
         <Routes>
           <Route index Component={Home} />
-          <Route path="service" />
+          <Route path="services" Component={Services} />
         </Routes>
         <Footer />
       </BrowserRouter>

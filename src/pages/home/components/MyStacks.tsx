@@ -4,16 +4,16 @@ const MyStacks = () => {
   return (
     <div aria-label="my stacks" className="mt-10">
       <div aria-label="head" className="gap-2 flex flex-col">
-        <h2 className="text-neutral-25 text-2xl font-bold flex flex-row gap-2 items-center">
+        <h2 className="text-neutral-25 text-xl sm:text-2xl font-bold flex flex-row gap-2 items-center">
           <Icon icon="material-symbols:stacks" />
           My Stacks
         </h2>
-        <p className="text-neutral-300 text-lg">
+        <p className="text-neutral-300 text-base sm:text-lg">
           Commitment to staying updated with the latest design trends and
           techniques.
         </p>
       </div>
-      <div className="border-t border-neutral-700 border-dashed mt-6 gap-5 flex-col pt-7 grid grid-cols-2">
+      <div className="border-t border-neutral-700 border-dashed mt-6 gap-3 md:gap-5 flex-col pt-7 grid md:grid-cols-2">
         {Array.from({ length: 6 }).map(() => (
           <div className="flex group flex-row justify-between items-center bg-neutral-900 p-3 rounded-2xl border border-neutral-750 hover:bg-neutral-850 transition-all cursor-pointer">
             <div className="flex gap-2 items-center">

@@ -54,7 +54,7 @@ function Stats() {
         hoverSpeed={0}
         scaleOnHover
         fadeOut
-        fadeOutColor="#000"
+        fadeOutColor="#050505"
         ariaLabel="Technology partners"
       />
       <div className="border-t border-b border-dashed border-neutral-700 p-5 flex gap-10 justify-around flex-row">

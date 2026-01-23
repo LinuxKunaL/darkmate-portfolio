@@ -3,7 +3,7 @@ import Badge from "@components/ui/Badge";
 type Props = {};
 export default function Navbar({}: Props) {
   return (
-    <div className="p-6 border border-neutral-650 flex justify-between items-center">
+    <div className="p-5 md:p-6 md:border md:justify-self-auto sm:justify-self-center md:w-auto sm:w-[80%] border-neutral-650 flex justify-between items-center">
       <Badge variant="solid">
         <div className="flex gap-2 items-center p-2">
           <div className="size-2 rounded-full bg-success-500">
@@ -12,7 +12,7 @@ export default function Navbar({}: Props) {
           Available For Work
         </div>
       </Badge>
-      <div className="flex flex-row gap-3 items-center">
+      <div className="hidden md:flex flex-row gap-3 items-center">
         <p className="text-base font-semibold text-neutral-300">
           Local Time ( IST )
         </p>
