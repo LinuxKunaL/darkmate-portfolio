@@ -1,4 +1,6 @@
 import Button from "./Button";
+import Badge from "./Badge";
+import Parallax from "@components/motion/Parallax";
 
 type Props = {
   title: string;
@@ -9,23 +11,46 @@ type Props = {
 };
 function ProjectCard({ title, image, link, description, tags }: Props) {
   return (
-    <div className="p-2 lg:pr-4 flex flex-col lg:flex-row gap-2 sm:gap-5 bg-neutral-900 rounded-xl border border-neutral-700">
-      <div className="rounded-xl flex overflow-hidden flex-1 object-cover">
-        <img className="h-full object-cover" src={image} alt={title} />
+    <div className="p-3 lg:p-4 flex flex-col lg:flex-row gap-5 glass-card rounded-2xl project-card group relative overflow-hidden">
+      <div className="absolute top-0 right-0 w-24 h-24 bg-white/5 blur-3xl rounded-full"></div>
+      
+      <div className="rounded-xl flex overflow-hidden aspect-video lg:h-auto lg:w-64 xl:w-80 border border-neutral-800 group-hover:border-white/10 transition-colors duration-500 relative">
+        <Parallax offset={15} className="size-full">
+          <img className="w-full h-[120%] object-cover object-top group-hover:scale-105 transition-transform duration-700" src={image} alt={title} />
+        </Parallax>
       </div>
-      <div className="text-white p-3 lg:py-3 gap-4 flex flex-col flex-1">
-        <div className="flex flex-row justify-between items-center">
-          <h2 className="text-2xl font-bold">{title}</h2>
-          <Button icon="link" url={link}>
-            Github
+
+      <div className="text-white flex flex-col flex-1 gap-4">
+        <div className="flex flex-row justify-between items-start">
+          <div className="flex flex-col gap-1">
+            <h2 className="text-2xl font-black tracking-tight group-hover:text-white transition-all duration-300">{title}</h2>
+            <div className="flex flex-wrap gap-2 mt-1">
+              {tags.map((tag, i) => (
+                <Badge key={i} variant="accent" className="text-[10px] uppercase tracking-widest px-2 py-0">
+                  {tag}
+                </Badge>
+              ))}
+            </div>
+          </div>
+          <Button icon="github" url={link} variant="accent" className="size-11 !p-0 rounded-full shadow-lg shadow-white/5 flex items-center justify-center"/>
+        </div>
+
+        <div className="h-[1px] w-full bg-gradient-to-r from-neutral-800 via-neutral-700/50 to-neutral-800"></div>
+        
+        <p className="text-neutral-400 font-medium text-sm sm:text-base leading-relaxed">
+          {description}
+        </p>
+
+        <div className="mt-auto pt-2">
+          <Button 
+            url={link} 
+            icon="arrow-top-right" 
+            iconPlace="after"
+            className="w-fit text-xs px-4 py-1.5 border-white/10 text-neutral-300 hover:text-white"
+          >
+            VIEW CASE STUDY
           </Button>
         </div>
-        <div className="flex flex-wrap flex-row xs:justify-normal justify-between xs:gap-8 text-neutral-300 xs:text-base text-sm  font-semibold py-3 border-t border-b border-neutral-750 text-nowrap">
-          <li className="list-none">{tags[0]}</li>
-          <li className="xs:list-disc list-none">{tags[1]}</li>
-          <li className="xs:list-disc list-none">{tags[2]}</li>
-        </div>
-        <p className="text-neutral-300 font-medium xs:text-base text-sm ">{description}</p>
       </div>
     </div>
   );

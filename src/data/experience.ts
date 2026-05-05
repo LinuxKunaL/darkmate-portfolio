@@ -11,7 +11,7 @@ export default [
     descriptionHeader: "Frontend Developer",
     working: {
       from: "2024",
-      to: "Present",
+      to: "2026",
     },
   },
 ];

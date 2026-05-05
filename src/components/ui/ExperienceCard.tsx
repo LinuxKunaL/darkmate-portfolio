@@ -11,56 +11,57 @@ export default function ExperienceCard({
   working,
 }: TExperience) {
   return (
-    <div className="p-4 flex flex-col gap-6 bg-neutral-900 rounded-xl border border-neutral-750">
+    <div className="p-5 flex flex-col gap-6 glass-card rounded-2xl experience-card relative overflow-hidden group">
+      <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-white/10 to-transparent"></div>
+      
       <div
         aria-label="head"
-        className="flex flex-row justify-between items-center"
+        className="flex flex-row justify-between items-start sm:items-center"
       >
-        <div className="flex gap-3">
+        <div className="flex gap-4">
           <div
             aria-label="icon"
-            className="p-0.5 xs:p-1 border border-neutral-700 justify-center items-center flex rounded-xl xs:size-14 size-11 bg-neutral-750"
+            className="p-1.5 border border-neutral-700 justify-center items-center flex rounded-xl size-14 bg-neutral-850/80 shadow-inner group-hover:border-white/20 transition-colors duration-300"
           >
-            <img src={icon} alt="" />
+            <img src={icon} alt={name} className="size-full object-contain" />
           </div>
           <div className="flex flex-col gap-1">
-            <span className="text-neutral-25 text-lg text-nowrap sm:text-xl font-semibold flex gap-1">
-              {name}{" "}
+            <span className="text-neutral-25 text-lg sm:text-xl font-bold flex flex-wrap gap-2 items-center">
+              {name}
               <Badge
-                variant="solid"
-                className="xs:block! hidden! opacity-70 py-0.5! w-fit"
+                variant="accent"
+                className="opacity-90 py-0.5"
               >
                 {position}
               </Badge>
             </span>
-            <legend className="text-neutral-300 text-base font-semibold flex flex-row gap-2">
+            <div className="text-neutral-300 text-sm font-semibold tracking-wide uppercase">
               {role}
-              <Badge
-                variant="solid"
-                className="block! xs:hidden! opacity-70 py-0.5! w-fit"
-              >
-                {position}
-              </Badge>
-            </legend>
+            </div>
           </div>
         </div>
-        <h2 className="text-neutral-25 text-2xl font-bold sm:block hidden">
-          {working.from} - {working.to}
+        <div className="text-right hidden sm:block">
+          <h2 className="text-white text-2xl font-black tracking-tighter">
+            {working.from} — {working.to}
+          </h2>
+        </div>
+      </div>
+
+      <div className="sm:hidden border-t border-neutral-800/50 pt-4">
+        <h2 className="text-white text-xl font-black">
+          {working.from} — {working.to}
         </h2>
       </div>
-      <div className="p-4 border-t border-b border-neutral-750 sm:hidden">
-        <h2 className="text-neutral-25 text-xl sm:text-2xl font-bold">
-          {working.from} - {working.to}
-        </h2>
-      </div>
+
       <div
         aria-label="description"
-        className="p-4 bg-neutral-950 rounded-xl border border-neutral-750"
+        className="p-5 bg-neutral-950/40 rounded-xl border border-neutral-800/50 group-hover:border-white/10 transition-colors duration-300"
       >
-        <span className="text-neutral-25 font-semibold">
+        <span className="text-neutral-50 font-bold text-base flex items-center gap-2">
+          <div className="size-1.5 rounded-full bg-white"></div>
           {descriptionHeader}
         </span>
-        <p className="text-neutral-300 mt-1 sm:mt-2 sm:text-base text-sm font-medium">
+        <p className="text-neutral-400 mt-2 sm:text-base text-sm font-medium leading-relaxed">
           {description}
         </p>
       </div>

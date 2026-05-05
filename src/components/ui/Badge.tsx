@@ -2,7 +2,7 @@ import { clsx } from "clsx";
 import type React from "react";
 
 type Props = {
-  variant?: "solid" | "outline";
+  variant?: "solid" | "outline" | "accent";
   className?: string;
   children: React.ReactNode[] | React.ReactNode | string;
 };
@@ -10,7 +10,8 @@ type Props = {
 const Badge = (props: Props) => {
   const variantStyles = {
     solid: "bg-neutral-750 border border-neutral-650 text-neutral-200",
-    outline: "border border-blue-500 text-blue-500",
+    outline: "border border-white/40 text-white",
+    accent: "badge-accent font-semibold",
   };
 
   return (
@@ -18,7 +19,7 @@ const Badge = (props: Props) => {
       className={clsx(
         props.className,
         variantStyles[props.variant || "solid"],
-        "inline-block px-3 py-1 rounded-full text-sm font-medium border border-border-default",
+        "inline-block px-3 py-1 rounded-full text-xs font-medium backdrop-blur-md transition-all duration-300",
       )}
     >
       {props.children}
