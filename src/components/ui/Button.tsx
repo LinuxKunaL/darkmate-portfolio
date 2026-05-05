@@ -12,7 +12,9 @@ type Props = {
   onClick?: () => void;
   iconPlace?: "after" | "before";
   url?: string;
+  variant?: "default" | "accent";
 };
+
 export default function Button({
   icon,
   children,
@@ -23,6 +25,7 @@ export default function Button({
   decryptedTextSpeed = 70,
   iconPlace = "before",
   onClick,
+  variant = "default",
 }: Props) {
   return (
     <div
@@ -36,19 +39,26 @@ export default function Button({
         }
       }}
       className={clsx(
-        "bg-neutral-800 border  border-neutral-700 sm:text-lg text-base px-4 py-2 text-center hover:text-neutral-100 transition-all text-neutral-300 font-semibold justify-center rounded-xl gap-2 flex flex-row items-center hover:bg-neutral-700 cursor-pointer select-none",
+        "btn-glow border sm:text-base text-sm px-5 py-2.5 text-center transition-all duration-300 font-bold justify-center rounded-xl gap-2 flex flex-row items-center cursor-pointer select-none",
+        variant === "accent" 
+          ? "bg-white/10 border-white/20 text-white hover:bg-white/20" 
+          : "bg-neutral-800/40 border-neutral-700 text-neutral-300 hover:text-white hover:bg-neutral-700/60",
         className,
         isActive &&
-          "bg-neutral-700! text-neutral-100! border-dashed border-neutral-600!",
+          "bg-white/20! text-white! border-dashed border-white/50!",
       )}
     >
-      {iconPlace == "before" && <Icon icon={`mdi:${icon}`} fontSize={25} />}
-      {isDecryptedText ? (
-        <DecryptedText text={children as string} speed={decryptedTextSpeed} />
-      ) : (
-        children
+      {iconPlace == "before" && icon && <Icon icon={icon.includes(":") ? icon : `mdi:${icon}`} fontSize={22} className={variant === "accent" ? "text-white" : ""} />}
+      {children && children.toString().trim() !== "" && (
+        <span className={clsx(isActive && "text-white")}>
+          {isDecryptedText ? (
+            <DecryptedText text={children as string} speed={decryptedTextSpeed} />
+          ) : (
+            children
+          )}
+        </span>
       )}
-      {iconPlace == "after" && <Icon icon={`mdi:${icon}`} fontSize={25} />}
+      {iconPlace == "after" && icon && <Icon icon={icon.includes(":") ? icon : `mdi:${icon}`} fontSize={22} className={variant === "accent" ? "text-white" : ""} />}
     </div>
   );
 }
