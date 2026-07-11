@@ -24,10 +24,14 @@ export default function CursorSpotlight() {
     };
 
     const animate = () => {
-      currentX += (mouseX - currentX) * 0.08;
-      currentY += (mouseY - currentY) * 0.08;
-      spotlight.style.left = `${currentX}px`;
-      spotlight.style.top = `${currentY}px`;
+      const dx = mouseX - currentX;
+      const dy = mouseY - currentY;
+      // Only write styles while the spotlight is still catching up
+      if (Math.abs(dx) > 0.1 || Math.abs(dy) > 0.1) {
+        currentX += dx * 0.08;
+        currentY += dy * 0.08;
+        spotlight.style.transform = `translate3d(${currentX}px, ${currentY}px, 0) translate(-50%, -50%)`;
+      }
       animFrame = requestAnimationFrame(animate);
     };
 

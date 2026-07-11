@@ -39,9 +39,7 @@ export default function Navbar({ }: Props) {
       <div className="flex flex-row gap-3">
         <Badge variant="solid">
           <div className="flex gap-2 items-center p-2">
-            <div className="size-2 rounded-full bg-white relative">
-              <div className="size-2 rounded-full animate-ping bg-white absolute inset-0" />
-            </div>
+            <div className="size-2 rounded-full bg-white relative" />
             Available For Work
           </div>
         </Badge>
