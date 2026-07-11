@@ -13,6 +13,7 @@ const androidProjects: TProject[] = [
     title: "GigaBot",
     image: gigabot,
     link: "https://github.com/LinuxKunaL/GigaCortex-ai-chat-app",
+    liveLink: "",
     description:
       "AI app with real-time chat, authentication, credits, and multiple model integrations.",
     tags: ["React Native", "Ollama", "Soket.io"],
@@ -21,6 +22,7 @@ const androidProjects: TProject[] = [
     title: "GigaVenue",
     image: gigavenue,
     link: "https://github.com/LinuxKunaL",
+    liveLink: "",
     description:
       "React Native wedding venue booking app featuring a full management dashboard.",
     tags: ["MERN Stack", "Tailwind Css", "Dashboard"],
@@ -32,6 +34,7 @@ const web3Projects: TProject[] = [
     title: "Gigalate",
     image: gigalate,
     link: "https://github.com/LinuxKunaL/gigalate-crypto-wallet",
+    liveLink: "",
     description:
       "Browser crypto wallet smooth DeFi usage, built with React, web3, ethers.",
     tags: ["React js", "web3.js", "ethers.js"],
@@ -40,6 +43,7 @@ const web3Projects: TProject[] = [
     title: "GigaTrade",
     image: gigatrade,
     link: "https://github.com/LinuxKunaL/gigatrade-NFTs-Marketplace",
+    liveLink: "",
     description:
       "GigaTrade enables users to buy, sell, and trade NFTs on blockchain.",
     tags: ["MERN Stack", "Solidity", "Web3"],
@@ -51,6 +55,7 @@ const webProjects: TProject[] = [
     title: "FinTeen",
     image: finteen,
     link: "https://www.fin-teen.com",
+    liveLink: "https://www.fin-teen.com",
     description:
       "Empowering enthusiasts with an immersive online LMS for schools.",
     tags: ["MERN Stack", "Tailwind Css", "LMS"],
@@ -59,6 +64,7 @@ const webProjects: TProject[] = [
     title: "GigaSync",
     image: gigasync,
     link: "https://github.com/LinuxKunaL/gigasync-messaging-app",
+    liveLink: "",
     description:
       "WhatsApp-inspired messaging app featuring calls, video calling, authentication, and Google login.",
     tags: ["MERN Stack", "WebRTC", "Soket.io"],
